@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.dist/
+.playwright-mcp/
+.openai/
+.env
+.env.*
+*.local
+.DS_Store
+
+# Unused root debug/test images
+/*.jpg
